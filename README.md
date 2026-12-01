@@ -27,6 +27,9 @@ Applications typically **hand-author** `schema-definition.json` in source contro
 apply it to each environment's database on startup. Serializing a live database is
 optional bootstrap. See [Hand-authoring](docs/HAND_AUTHORING.md).
 
+The library has been featured in the article
+https://dzone.com/articles/declarative-database-schema-management
+
 ## Start here
 
 | Goal | Guide |
